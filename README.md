@@ -20,3 +20,7 @@
 
 Когда удобнее использовать TryParse вместо Parse с обработкой исключения?
 Ответ: Когда неверный ввод пользователя обычная, ожидаемая ситуация. TryParse возвращает false без исключения код получается проще и работает быстрее
+
+
+<img width="271" height="491" alt="result-Konovalov" src="https://github.com/user-attachments/assets/a1ad84b7-501d-4b12-bd50-a7fe2f50d54a" />
+
